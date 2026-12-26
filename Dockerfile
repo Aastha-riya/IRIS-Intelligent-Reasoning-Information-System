@@ -18,9 +18,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 
 # Install Python dependencies first (cached layer)
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
+COPY requirements-render.txt .
+RUN pip install --no-cache-dir -r requirements-render.txt
 # Copy source
 COPY . .
 
