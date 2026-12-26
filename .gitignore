@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+logs/
+data/conversations.json*
+.idea/
+.vscode/
+
+data/users.json
+data/conversations_*
+data/workspaces/
