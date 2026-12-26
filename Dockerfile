@@ -28,6 +28,6 @@ ENV STREAMLIT_SERVER_PORT=8501
 ENV STREAMLIT_SERVER_ADDRESS=0.0.0.0
 ENV STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
 
-EXPOSE 8501
+EXPOSE 10000
 
-CMD ["streamlit", "run", "ui/app.py"]
+CMD ["sh", "-c", "streamlit run render_app.py --server.address=0.0.0.0 --server.port=${PORT:-10000} --server.headless=true"]
